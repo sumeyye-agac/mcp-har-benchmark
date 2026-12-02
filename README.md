@@ -32,3 +32,7 @@ mcp dev server.py
 ```
 
 `mcp dev` opens the MCP Inspector, which needs Node 22.19 or newer. With an older Node it fails to start.
+
+## Licence
+
+Released under the [MIT License](LICENSE).
